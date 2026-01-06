@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="email">
+    <input type="text" id="password">
+
+    <br>
+        <input type="submit" value="submit" onclick="logIn()">
+
+    
+
+
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+
+<script>
+    const firebaseConfig = {
+    apiKey: "AIzaSyA2VEUq6DjY75mpnBrXEogv3NofMb5aM6M",
+    authDomain: "userauth-4899d.firebaseapp.com",
+    projectId: "userauth-4899d",
+    storageBucket: "userauth-4899d.firebasestorage.app",
+    messagingSenderId: "355080875990",
+    appId: "1:355080875990:web:c61f9217691f8ee76cfe77"
+  };
+
+ 
+  firebase.initializeApp(firebaseConfig);
+</script>
+
+
+<script src="login.js"></script>
+
+</body>
+</html>

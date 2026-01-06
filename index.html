@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <form action="">
+        <input type="email" placeholder="Enter Email" required id="email">
+    <br>
+    <br>
+    <input type="password" placeholder="Enter Password" required id="password">
+    <br>
+    <br>
+    <input type="text" id="name" placeholder="Enter Your Name">
+    <br>
+    <br>
+    <input type="number" id="number" placeholder="Enter Contact No">
+    <br>
+    <br>
+    <input type="number" name="" id="age" placeholder=" Enter Your Age" >
+    <input type="submit" value="submit" onclick="signUp()">
+    </form>
+
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.7.0/firebase-database-compat.js"></script>
+
+<script>
+    const firebaseConfig = {
+    apiKey: "AIzaSyA2VEUq6DjY75mpnBrXEogv3NofMb5aM6M",
+    authDomain: "userauth-4899d.firebaseapp.com",
+    databaseURL: "https://userauth-4899d-default-rtdb.firebaseio.com",
+    projectId: "userauth-4899d",
+    storageBucket: "userauth-4899d.firebasestorage.app",
+    messagingSenderId: "355080875990",
+    appId: "1:355080875990:web:c61f9217691f8ee76cfe77"
+  };
+
+ 
+  firebase.initializeApp(firebaseConfig);
+</script>
+    <script src="app.js"></script>
+</body>
+</html>
